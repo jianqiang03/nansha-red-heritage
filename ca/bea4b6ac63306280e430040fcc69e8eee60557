@@ -1,0 +1,69 @@
+.github/workflows/check.yml
+  s_8b189c6b520967::t_94434f45b5f78c 1-19
+.gitignore
+  s_8b189c6b520967::t_78f2ce01cebd4e 1-54
+.railwayignore
+  s_8b189c6b520967::t_d799dba9d7b463 1-11
+README.md
+  s_8b189c6b520967::t_4eed6127100b7c 1-114
+content/reviews/2026-12-05.json
+  s_8b189c6b520967::t_6c501f8151a3b2 1-683
+public/fonts/OFL.txt
+  s_8b189c6b520967::t_949aab569650e7 1-93
+public/images/heritage-vignettes.prompt.txt
+  s_8b189c6b520967::t_bc4e2d35752ba2 1-2
+public/images/resources/article-scenes.prompt.txt
+  s_8b189c6b520967::t_dafc04b07b7d52 1-2
+public/images/resources/themes.prompt.txt
+  s_8b189c6b520967::t_3cb5e4754fa6d0 1-2
+scripts/apply-content-review.py
+  s_8b189c6b520967::t_27040d0235cd7d 1-45
+src/app/globals.css
+  s_8b189c6b520967::t_4c82a2a00cac09 1-922
+src/app/page.tsx
+  s_8b189c6b520967::t_2135c4b79d2b7d 1-37
+src/app/resources/[id]/page.tsx
+  s_8b189c6b520967::t_deafb00ad5727e 1-187
+src/app/resources/page.tsx
+  s_8b189c6b520967::t_53dcede428187b 1-86
+src/app/sources/page.tsx
+  s_8b189c6b520967::t_1b8e6b1fd44b71 1-49
+src/components/article-illustration.tsx
+  s_8b189c6b520967::t_546480c394b421 1-10
+src/components/journey-home.tsx
+  s_8b189c6b520967::t_9724deed276b60 1-83
+src/components/resource-card.tsx
+  s_8b189c6b520967::t_4cee29c92faf1b 1-19
+src/components/resource-visual.tsx
+  s_8b189c6b520967::t_1b6e1538ff0464 1-25
+src/components/site-footer.tsx
+  s_8b189c6b520967::t_92e036d3ee7390 1-16
+src/components/site-header.tsx
+  s_8b189c6b520967::t_855cb450758c5c 1-33
+src/lib/db.ts
+  s_8b189c6b520967::t_12d8a9e22f298b 1-630
+src/lib/resource-illustrations.ts
+  s_8b189c6b520967::t_c42229b5309d8e 1-36
+src/lib/resource-visuals.ts
+  s_8b189c6b520967::t_74ec1a208d5931 1-41
+src/lib/seed-data.ts
+  s_8b189c6b520967::t_ed3957c7b3a4fd 1-670
+tests/catalog.test.ts
+  s_8b189c6b520967::t_758c094f391848 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cabea4b6ac63306280e430040fcc69e8eee60557",
+  "prompts": {},
+  "sessions": {
+    "s_8b189c6b520967": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a246bb-a620-70b3-946f-b829fca99d2b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "jianqiang <lijianqiang07@gmail.com>"
+    }
+  }
+}
